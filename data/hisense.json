@@ -1,10 +1,10 @@
 {
-  "scraped_at": "2026-11-30T17:45:54.560916+00:00",
+  "scraped_at": "2026-12-02T00:43:23.591824+00:00",
   "total": 188,
   "jumia_count": 80,
   "kilimall_count": 108,
-  "live_scrape": true,
-  "note": "",
+  "live_scrape": false,
+  "note": "Platforms blocked live scrape — showing last known prices. Add SCRAPER_API_KEY secret for reliable data.",
   "listings": [
     {
       "platform": "Jumia",
