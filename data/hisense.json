@@ -1,11 +1,24 @@
 {
-  "scraped_at": "2026-12-18T11:46:28.215761+00:00",
+  "scraped_at": "2026-12-19T11:14:45.597137+00:00",
   "total": 148,
   "jumia_count": 40,
   "kilimall_count": 108,
   "live_scrape": true,
   "note": "",
   "listings": [
+    {
+      "platform": "Jumia",
+      "name": "Hisense 55\" SMART",
+      "price_ksh": 47529,
+      "old_price_ksh": 120000,
+      "rating": null,
+      "url": "https://www.jumia.co.ke/customer/account/login/",
+      "image": null,
+      "discount_pct": 60.4,
+      "is_best_deal": true,
+      "screen_size": 55,
+      "model_key": "hisense_55_hisense_55"
+    },
     {
       "platform": "Jumia",
       "name": "Hisense 55\" SMART",
@@ -164,42 +177,16 @@
     },
     {
       "platform": "Jumia",
-      "name": "Hisense 32\" Smart",
-      "price_ksh": 18999,
-      "old_price_ksh": 38000,
+      "name": "Hisense 55\" QLED",
+      "price_ksh": 40319,
+      "old_price_ksh": 80000,
       "rating": null,
       "url": "https://www.jumia.co.ke/customer/account/login/",
       "image": null,
-      "discount_pct": 50.0,
+      "discount_pct": 49.6,
       "is_best_deal": true,
-      "screen_size": 32,
-      "model_key": "hisense_32_hisense_32"
-    },
-    {
-      "platform": "Jumia",
-      "name": "Hisense 43\" 4K",
-      "price_ksh": 31359,
-      "old_price_ksh": 60000,
-      "rating": null,
-      "url": "https://www.jumia.co.ke/customer/account/login/",
-      "image": null,
-      "discount_pct": 47.7,
-      "is_best_deal": true,
-      "screen_size": 43,
-      "model_key": "hisense_43_hisense_43"
-    },
-    {
-      "platform": "Jumia",
-      "name": "Hisense 32A4K",
-      "price_ksh": 18999,
-      "old_price_ksh": 36000,
-      "rating": null,
-      "url": "https://www.jumia.co.ke/customer/account/login/",
-      "image": null,
-      "discount_pct": 47.2,
-      "is_best_deal": true,
-      "screen_size": 32,
-      "model_key": "hisense_32_a4k"
+      "screen_size": 55,
+      "model_key": "hisense_55_hisense_55"
     },
     {
       "platform": "Jumia",
@@ -268,6 +255,19 @@
     },
     {
       "platform": "Jumia",
+      "name": "Hisense Smart T,V Re",
+      "price_ksh": 999,
+      "old_price_ksh": 1449,
+      "rating": null,
+      "url": "https://www.jumia.co.ke/customer/account/login/",
+      "image": null,
+      "discount_pct": 31.1,
+      "is_best_deal": true,
+      "screen_size": null,
+      "model_key": "hisense_hisense_sm"
+    },
+    {
+      "platform": "Jumia",
       "name": "Hisense 50A6",
       "price_ksh": 38601,
       "old_price_ksh": 55000,
@@ -330,19 +330,6 @@
       "is_best_deal": true,
       "screen_size": 43,
       "model_key": "hisense_43_q5"
-    },
-    {
-      "platform": "Jumia",
-      "name": "Hisense 50\" Smart",
-      "price_ksh": 38299,
-      "old_price_ksh": 50000,
-      "rating": null,
-      "url": "https://www.jumia.co.ke/customer/account/login/",
-      "image": null,
-      "discount_pct": 23.4,
-      "is_best_deal": true,
-      "screen_size": 50,
-      "model_key": "hisense_50_hisense_50"
     },
     {
       "platform": "Jumia",
@@ -411,19 +398,6 @@
     },
     {
       "platform": "Jumia",
-      "name": "Hisense 43\" SMART",
-      "price_ksh": 31995,
-      "old_price_ksh": 40000,
-      "rating": null,
-      "url": "https://www.jumia.co.ke/customer/account/login/",
-      "image": null,
-      "discount_pct": 20.0,
-      "is_best_deal": true,
-      "screen_size": 43,
-      "model_key": "hisense_43_hisense_43"
-    },
-    {
-      "platform": "Jumia",
       "name": "Hisense 50\" Smart",
       "price_ksh": 40495,
       "old_price_ksh": 50000,
@@ -463,6 +437,19 @@
     },
     {
       "platform": "Jumia",
+      "name": "Hisense 43\" SMART",
+      "price_ksh": 28995,
+      "old_price_ksh": 35000,
+      "rating": null,
+      "url": "https://www.jumia.co.ke/customer/account/login/",
+      "image": null,
+      "discount_pct": 17.2,
+      "is_best_deal": false,
+      "screen_size": 43,
+      "model_key": "hisense_43_hisense_43"
+    },
+    {
+      "platform": "Jumia",
       "name": "Hisense 50\" SMART",
       "price_ksh": 33403,
       "old_price_ksh": 40000,
@@ -473,6 +460,19 @@
       "is_best_deal": false,
       "screen_size": 50,
       "model_key": "hisense_50_hisense_50"
+    },
+    {
+      "platform": "Jumia",
+      "name": "Hisense 21\"",
+      "price_ksh": 1499,
+      "old_price_ksh": 1750,
+      "rating": null,
+      "url": "https://www.jumia.co.ke/customer/account/login/",
+      "image": null,
+      "discount_pct": 14.3,
+      "is_best_deal": false,
+      "screen_size": 21,
+      "model_key": "hisense_21_hisense_21"
     },
     {
       "platform": "Jumia",
@@ -593,16 +593,16 @@
     },
     {
       "platform": "Kilimall",
-      "name": "Hisense 43\" SMART",
-      "price_ksh": 31895,
+      "name": "Hisense 55Q5",
+      "price_ksh": 42495,
       "old_price_ksh": null,
       "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1002020844-Hisense-43Inch-4K-Ultra-HD-Smart-TV-with-Bluetooth-WiFi-HDR10-Dolby-Audio-and-VIDAA-OS",
+      "url": "https://www.kilimall.co.ke/listing/1002276272-Hisense-55-QLED-2K-Full-HD-Smart-TV-55Q5SKEN-with-VIDAA-OS-and-Bluetooth-54",
       "image": null,
       "discount_pct": null,
       "is_best_deal": false,
-      "screen_size": 43,
-      "model_key": "hisense_43_hisense_43"
+      "screen_size": 55,
+      "model_key": "hisense_55_q5"
     },
     {
       "platform": "Kilimall",
@@ -619,19 +619,6 @@
     },
     {
       "platform": "Kilimall",
-      "name": "Hisense 55Q5",
-      "price_ksh": 42495,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1002276272-Hisense-55-QLED-2K-Full-HD-Smart-TV-55Q5SKEN-with-VIDAA-OS-and-Bluetooth-54",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 55,
-      "model_key": "hisense_55_q5"
-    },
-    {
-      "platform": "Kilimall",
       "name": "Hisense 50\" SMART",
       "price_ksh": 38995,
       "old_price_ksh": null,
@@ -642,6 +629,19 @@
       "is_best_deal": false,
       "screen_size": 50,
       "model_key": "hisense_50_hisense_50"
+    },
+    {
+      "platform": "Kilimall",
+      "name": "Hisense 43\" SMART",
+      "price_ksh": 31895,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1002020844-Hisense-43Inch-4K-Ultra-HD-Smart-TV-with-Bluetooth-WiFi-HDR10-Dolby-Audio-and-VIDAA-OS",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 43,
+      "model_key": "hisense_43_hisense_43"
     },
     {
       "platform": "Kilimall",
@@ -681,19 +681,6 @@
       "is_best_deal": false,
       "screen_size": 50,
       "model_key": "hisense_50_hisense_50"
-    },
-    {
-      "platform": "Kilimall",
-      "name": "Hisense 55\" 4K",
-      "price_ksh": 46299,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1001973736-Hisense-55Q6Q-55-inch-4K-QLED-Frameless-Television-VIDAA-Smart-TV-with-Netflix-Youtube-USBSD-Bluetooth-WIFI-Television-TV",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 55,
-      "model_key": "hisense_55_hisense_55"
     },
     {
       "platform": "Kilimall",
@@ -840,6 +827,19 @@
     },
     {
       "platform": "Kilimall",
+      "name": "Hisense 55\" 4K",
+      "price_ksh": 46299,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1001973736-Hisense-55Q6Q-55-inch-4K-QLED-Frameless-Television-VIDAA-Smart-TV-with-Netflix-Youtube-USBSD-Bluetooth-WIFI-Television-TV",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 55,
+      "model_key": "hisense_55_hisense_55"
+    },
+    {
+      "platform": "Kilimall",
       "name": "Hisense 50\" SMART",
       "price_ksh": 38895,
       "old_price_ksh": null,
@@ -905,6 +905,19 @@
     },
     {
       "platform": "Kilimall",
+      "name": "Hisense 43A6",
+      "price_ksh": 31999,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1001778146-Hisense-43-Inch-SMART-TV-A6-Series-43A6-UHD-4K-FRAMELESS-Smart-TVNETFLIXYOUTUBEPRIMEVIDEONATURAL-COLOR-ENHNANCERBLUETOOTH-CONNECTIVITY-BUILTIN-WIFI-INBUILT-DECODERVIDAA-OSFREE-GIFTS",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 43,
+      "model_key": "hisense_43_a6"
+    },
+    {
+      "platform": "Kilimall",
       "name": "Hisense 55Q5",
       "price_ksh": 42995,
       "old_price_ksh": null,
@@ -941,19 +954,6 @@
       "is_best_deal": false,
       "screen_size": 55,
       "model_key": "hisense_55_hisense_55"
-    },
-    {
-      "platform": "Kilimall",
-      "name": "Hisense 43A6",
-      "price_ksh": 31999,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1001778146-Hisense-43-Inch-SMART-TV-A6-Series-43A6-UHD-4K-FRAMELESS-Smart-TVNETFLIXYOUTUBEPRIMEVIDEONATURAL-COLOR-ENHNANCERBLUETOOTH-CONNECTIVITY-BUILTIN-WIFI-INBUILT-DECODERVIDAA-OSFREE-GIFTS",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 43,
-      "model_key": "hisense_43_a6"
     },
     {
       "platform": "Kilimall",
@@ -1165,6 +1165,19 @@
     },
     {
       "platform": "Kilimall",
+      "name": "Hisense 50\" SMART",
+      "price_ksh": 35795,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1002246639-HISENSE-50-INCH-SMART-TV-QLED-TV-50Q5-2K-Full-HD-TV-VIDAA-OS-DOLBY-AUDIO-Bluetooth-Connectivity-WIFI-TV-NETFLIX-YOUTUBE-TV-PRIME-VIDEO-HISENSE-50-HISENSE-TVFREE-TV-GUARDWALL-BRACKETEXTENSION-CABLE",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 50,
+      "model_key": "hisense_50_hisense_50"
+    },
+    {
+      "platform": "Kilimall",
       "name": "Hisense 65\" Smart",
       "price_ksh": 77999,
       "old_price_ksh": null,
@@ -1188,19 +1201,6 @@
       "is_best_deal": false,
       "screen_size": 43,
       "model_key": "hisense_43_hisense_43"
-    },
-    {
-      "platform": "Kilimall",
-      "name": "Hisense 50\" SMART",
-      "price_ksh": 35795,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1002246639-HISENSE-50-INCH-SMART-TV-QLED-TV-50Q5-2K-Full-HD-TV-VIDAA-OS-DOLBY-AUDIO-Bluetooth-Connectivity-WIFI-TV-NETFLIX-YOUTUBE-TV-PRIME-VIDEO-HISENSE-50-HISENSE-TVFREE-TV-GUARDWALL-BRACKETEXTENSION-CABLE",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 50,
-      "model_key": "hisense_50_hisense_50"
     },
     {
       "platform": "Kilimall",
@@ -1292,6 +1292,19 @@
       "is_best_deal": false,
       "screen_size": 85,
       "model_key": "hisense_85_hisense_85"
+    },
+    {
+      "platform": "Kilimall",
+      "name": "Hisense 55\" SMART",
+      "price_ksh": 46995,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1001972785-Hisense-55-4K-QLED-Smart-TV-with-Dolby-Audio-and-Voice-Control",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 55,
+      "model_key": "hisense_55_hisense_55"
     },
     {
       "platform": "Kilimall",
@@ -1724,19 +1737,6 @@
     },
     {
       "platform": "Kilimall",
-      "name": "Hisense 43\" 4K",
-      "price_ksh": 29999,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1001872214-Hisense-43Q6Q-43-inch-4K-UHD-QLED-Smart-TV-with-Dolby-Vision-Netflix-YouTube-VIDAA-Smart-TV",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 43,
-      "model_key": "hisense_43_hisense_43"
-    },
-    {
-      "platform": "Kilimall",
       "name": "Hisense 32\" Smart",
       "price_ksh": 19995,
       "old_price_ksh": null,
@@ -1880,6 +1880,19 @@
     },
     {
       "platform": "Kilimall",
+      "name": "Hisense 50\" Smart",
+      "price_ksh": 40695,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1002198211-Hisense-50-4K-UHD-QLED-Smart-TV-with-Dolby-Vision-Dolby-Atmos-HDR10-and-VIDAA-OS",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 50,
+      "model_key": "hisense_50_hisense_50"
+    },
+    {
+      "platform": "Kilimall",
       "name": "Hisense 55\" SMART",
       "price_ksh": 46795,
       "old_price_ksh": null,
@@ -1893,6 +1906,19 @@
     },
     {
       "platform": "Kilimall",
+      "name": "Hisense 43\" 4K",
+      "price_ksh": 29999,
+      "old_price_ksh": null,
+      "rating": null,
+      "url": "https://www.kilimall.co.ke/listing/1001872214-Hisense-43Q6Q-43-inch-4K-UHD-QLED-Smart-TV-with-Dolby-Vision-Netflix-YouTube-VIDAA-Smart-TV",
+      "image": null,
+      "discount_pct": null,
+      "is_best_deal": false,
+      "screen_size": 43,
+      "model_key": "hisense_43_hisense_43"
+    },
+    {
+      "platform": "Kilimall",
       "name": "Hisense 55\" 4K",
       "price_ksh": 43999,
       "old_price_ksh": null,
@@ -1903,32 +1929,6 @@
       "is_best_deal": false,
       "screen_size": 55,
       "model_key": "hisense_55_hisense_55"
-    },
-    {
-      "platform": "Kilimall",
-      "name": "Hisense 32A4",
-      "price_ksh": 19998,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/2060361-Hisense-32inch-4K-Smart-TV-with-VIDAA-OS",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 32,
-      "model_key": "hisense_32_a4"
-    },
-    {
-      "platform": "Kilimall",
-      "name": "Hisense 50\" Smart",
-      "price_ksh": 40595,
-      "old_price_ksh": null,
-      "rating": null,
-      "url": "https://www.kilimall.co.ke/listing/1002198271-Hisense-50-4K-UHD-QLED-Smart-TV-with-Dolby-Vision-Dolby-Atmos-HDR10-and-VIDAA-OS",
-      "image": null,
-      "discount_pct": null,
-      "is_best_deal": false,
-      "screen_size": 50,
-      "model_key": "hisense_50_hisense_50"
     }
   ]
 }
